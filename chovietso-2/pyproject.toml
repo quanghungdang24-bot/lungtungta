@@ -1,7 +1,7 @@
 [project]
 name = "chovietso"
 version = "1.0.0"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
   "Flask==3.1.1",
   "pandas==2.3.1",
